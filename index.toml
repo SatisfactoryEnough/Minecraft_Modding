@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "client_mods.txt"
-hash = "94cd87f080c51232c931edda868a2bfb744ae2cebcc15ebf60b29b6587fa9e03"
-
-[[files]]
 file = "mods/clear-fog.pw.toml"
 hash = "0c90bd82b3676fbdb741307248099044c5ee1f652f569370a04a6907b8a76a84"
 metafile = true
