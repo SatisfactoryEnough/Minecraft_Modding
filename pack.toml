@@ -1,0 +1,13 @@
+name = "Our_Server_Mods"
+author = "SatisfactoryEnough"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3061ae82529701f1169f90ea91a72e6a13bccc01d6582203b3a94ce7939520a0"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"

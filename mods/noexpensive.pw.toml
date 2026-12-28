@@ -1,0 +1,13 @@
+name = "NoExpensive"
+filename = "NoExpensive-26.4.1-1.11.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2nz0kJ1N/versions/F5iWtKFB/NoExpensive-26.4.1-1.11.1.jar"
+hash-format = "sha512"
+hash = "b06191060f40fe68e52afcd3aa64db74ea6eb7f71cd1d3e32b578663bc9c0447785dee0a9e043a4a7087de878ca562d6b5495cd1a6149300f8119ba09f356892"
+
+[update]
+[update.modrinth]
+mod-id = "2nz0kJ1N"
+version = "F5iWtKFB"
