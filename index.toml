@@ -1,11 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/clear-fog.pw.toml"
-hash = "0c90bd82b3676fbdb741307248099044c5ee1f652f569370a04a6907b8a76a84"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
